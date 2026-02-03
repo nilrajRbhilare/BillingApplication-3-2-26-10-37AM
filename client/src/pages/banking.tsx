@@ -76,7 +76,7 @@ export default function Banking() {
                   name="accountType"
                   render={({ field }) => (
                     <FormItem className="space-y-3">
-                      <FormLabel className="text-destructive font-medium">Select Account Type*</FormLabel>
+                      <FormLabel className="font-medium">Select Account Type*</FormLabel>
                       <FormControl>
                         <RadioGroup
                           onValueChange={field.onChange}
@@ -102,7 +102,7 @@ export default function Banking() {
                     name="accountName"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel className="text-destructive font-medium">Account Name*</FormLabel>
+                        <FormLabel className="font-medium">Account Name*</FormLabel>
                         <FormControl>
                           <Input {...field} />
                         </FormControl>
@@ -130,7 +130,7 @@ export default function Banking() {
                     name="currency"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel className="text-destructive font-medium">Currency*</FormLabel>
+                        <FormLabel className="font-medium">Currency*</FormLabel>
                         <Select onValueChange={field.onChange} defaultValue={field.value}>
                           <FormControl>
                             <SelectTrigger>

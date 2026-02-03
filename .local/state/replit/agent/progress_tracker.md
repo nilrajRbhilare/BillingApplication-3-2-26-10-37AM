@@ -5,3 +5,4 @@
 [x] 5. Implement Banking section with manual bank details entry
 [x] 6. Remove "Connect Bank" and "Filter" buttons from Banking section
 [x] 7. Remove Credit Card radio button from banking page
+[x] 8. Remove red color highlight from mandatory form labels in banking page
