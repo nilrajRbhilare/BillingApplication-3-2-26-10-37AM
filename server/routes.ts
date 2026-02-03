@@ -7985,5 +7985,19 @@ export async function registerRoutes(
     }
   });
 
+  // Bank Accounts
+  app.get("/api/bank-accounts", async (_req, res) => {
+    const accounts = await storage.getBankAccounts();
+    res.json({ success: true, data: accounts });
+  });
+
+  app.post("/api/bank-accounts", async (req, res) => {
+    try {
+      const account = await storage.createBankAccount(req.body);
+      res.json({ success: true, data: account });
+    } catch (error: any) {
+      res.status(400).json({ success: false, message: error.message });
+    }
+  });
   return httpServer;
 }
