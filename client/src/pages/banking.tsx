@@ -271,9 +271,6 @@ export default function Banking() {
           >
             <Plus className="h-4 w-4" /> Add Bank Account
           </Button>
-          <Button variant="outline" className="gap-2">
-            <Link2 className="h-4 w-4" /> Connect Bank
-          </Button>
         </div>
       </div>
 
@@ -282,9 +279,6 @@ export default function Banking() {
           <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
           <Input placeholder="Search bank accounts..." className="pl-9" />
         </div>
-        <Button variant="outline" className="gap-2">
-          <Filter className="h-4 w-4" /> Filter
-        </Button>
       </div>
 
       {isLoading ? (
@@ -327,7 +321,7 @@ export default function Banking() {
             </div>
             <h3 className="text-lg font-semibold mb-2">No bank accounts added</h3>
             <p className="text-muted-foreground mb-4 max-w-sm">
-              Add your bank accounts manually or connect them to automatically import transactions and reconcile your books.
+              Add your bank accounts manually to reconcile your books.
             </p>
             <Button className="gap-2 bg-blue-600 hover:bg-blue-700" onClick={() => setShowAddForm(true)}>
               <Plus className="h-4 w-4" /> Add Your First Bank Account
