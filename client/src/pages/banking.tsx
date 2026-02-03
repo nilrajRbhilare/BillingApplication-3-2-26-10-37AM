@@ -64,7 +64,7 @@ export default function Banking() {
           <Button variant="ghost" size="icon" onClick={() => setShowAddForm(false)}>
             <ArrowLeft className="h-4 w-4" />
           </Button>
-          <h1 className="text-2xl font-bold">Add Bank or Credit Card</h1>
+          <h1 className="text-2xl font-bold">Add Bank Account</h1>
         </div>
 
         <Card>
@@ -88,12 +88,6 @@ export default function Banking() {
                               <RadioGroupItem value="bank" />
                             </FormControl>
                             <FormLabel className="font-normal">Bank</FormLabel>
-                          </FormItem>
-                          <FormItem className="flex items-center space-x-2 space-y-0">
-                            <FormControl>
-                              <RadioGroupItem value="credit_card" />
-                            </FormControl>
-                            <FormLabel className="font-normal">Credit Card</FormLabel>
                           </FormItem>
                         </RadioGroup>
                       </FormControl>

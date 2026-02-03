@@ -1,30 +1,3 @@
 {
-  "bankAccounts": [
-    {
-      "accountType": "bank",
-      "accountName": "4rtttttt464554",
-      "accountCode": "554765",
-      "currency": "INR",
-      "accountNumber": "y666556",
-      "bankName": "thty",
-      "ifsc": "65y565",
-      "description": "rntnf",
-      "isPrimary": false,
-      "id": "24719ca9-fcfc-4eef-bf3f-9c3ff1d6a8e8",
-      "createdAt": "2026-02-03T04:50:36.423Z"
-    },
-    {
-      "accountType": "bank",
-      "accountName": "Nilraj Ramdas Bhilare",
-      "accountCode": "554765",
-      "currency": "INR",
-      "accountNumber": "",
-      "bankName": "",
-      "ifsc": "",
-      "description": "",
-      "isPrimary": false,
-      "id": "80ff6085-0193-4a3c-bff7-45314be94345",
-      "createdAt": "2026-02-03T04:50:53.869Z"
-    }
-  ]
+  "bankAccounts": []
 }
